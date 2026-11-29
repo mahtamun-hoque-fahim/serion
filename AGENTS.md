@@ -412,3 +412,10 @@ Newest last. Date, decision, reason.
   numbers are removed; the "On this page" list highlights the part being
   scrolled through. `PolicyToc.tsx` does that with one rAF scroll handler and
   `aria-current="location"`, so screen readers hear it too.
+- **2026-11-29 — no container queries, no drawn overlays.** The owner's post
+  sent visitors through Facebook's in-app browser, where the hero dashboard
+  spilled down the page as full-size text: that WebView ignores `cqw`, so
+  every drawn size fell back. Hotfix without asking (owner: "fix and deploy"):
+  `@supports not (width: 1cqw)` hides `.hero-dash`, `.dashboard-card` and
+  `.laptop-ui`; the laptop art and copy still read. A real fallback (sizes
+  that work without container units) can follow.

@@ -5,7 +5,7 @@ The single source of truth for anyone (person or agent) picking this project up.
 change that alters behavior, rules, files, workflow or status** (see
 "Keeping this file current" at the end).
 
-Last updated: 2026-11-28, version 1.3.0 (published; the site now follows the latest release on its own) (Serion updates itself from GitHub
+Last updated: 2026-11-29, version 1.3.0 (published; the site now follows the latest release on its own) (Serion updates itself from GitHub
 Releases: a one-click banner in the dashboard), plus the landing site, now live at
 https://serion-here.vercel.app. The landing page
 was rebuilt to the owner's new comp, with the owner's laptop, orb and glow art
@@ -585,7 +585,8 @@ through the UI, battery quit.
 | `ca630d3` | Download buttons link `releases/latest/download/Serion_x64-setup.exe`; the release workflow (`site-rebuild.yml`) copies each release's installer to that fixed name, then rebuilds the site; 1.3.0 got the copy by hand. Closing section: the owner's movie laptop (`site/public/cta-laptop.png`) replaces the hourglass laptop and the Take a Break pill (`ScreenLaptop.tsx` deleted), the pill kept 30px in view; the end-of-section blur is removed; the button's sweep and dark-to-blue now repeat every 4 s |
 | `e39107a` | Closing button: dark to blue once, during the first light sweep, then stays blue; the sweep repeats every 5 s |
 | `1b45275` | `/privacy/` page with a Summary toggle per part, linked from the header (was the FAQ anchor) and the footer; header and footer links made root-relative so they work from it; header button no longer shows a double gap in "Download for Windows" |
-| (this commit) | Privacy page: headline "Your screen time, / your computer." with no eyebrow, no part numbers, and the "On this page" list highlights the part being read (`PolicyToc.tsx`) |
+| `6b3829e` | Privacy page: headline "Your screen time, / your computer." with no eyebrow, no part numbers, and the "On this page" list highlights the part being read (`PolicyToc.tsx`) |
+| (this commit) | Browsers without container query units (old Android WebViews, Facebook's in-app browser) hide the drawn dashboards and laptop overlays instead of spilling them as full-size text (`@supports not (width: 1cqw)` at the end of `site/app/globals.css`) |
 
 Decisions worth knowing (and *why*): Tauri over Electron for a 24/7 widget
 (memory); a custom drag because the native one blocks page events; offered

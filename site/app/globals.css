@@ -2830,3 +2830,15 @@ html:not(.fx) .dm-track b {
     color: #000;
   }
 }
+
+/* Browsers without container query units (old Android WebViews, some in-app
+   browsers such as Facebook's) ignore every cqw size, so the drawn dashboard
+   and the laptop overlays spill out as full-size text. Hide them there; the
+   laptop art and the copy still read. */
+@supports not (width: 1cqw) {
+  .hero-dash,
+  .dashboard-card,
+  .laptop-ui {
+    display: none;
+  }
+}
