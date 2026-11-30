@@ -4,10 +4,9 @@ Serion is designed, built and owned by **Mahtamun Hoque Fahim**.
 
 ## Co-authors
 
-Every AI model that worked on Serion is credited here, whether or not its
-commits carry a `Co-Authored-By` trailer. Rewriting history to add trailers
-would change every commit hash and the published tags, so this file is the
-record instead.
+Every AI model that worked on Serion is credited here. On 2026-11-30 the
+owner had Claude's `Co-Authored-By` trailers removed from the git history, so
+this file is the only record. The commit hashes below are the rewritten ones.
 
 ### Claude Opus 5.5 `<noreply@anthropic.com>` (Claude Code)
 
@@ -15,33 +14,33 @@ Co-authored these 24 commits, from the first scaffold to the 1.1.0 release:
 
 | Commit | What it did |
 |---|---|
-| `5b5b506` | Project setup: Tauri v2 + React + TS scaffold and window probe |
-| `3187bcd` | Tracker core and pill UI |
-| `4d89cc5` | Smaller pill, Google Sans, idle and hold icons |
-| `3e75c37` | Show an eye icon while counting |
-| `4a4ee43` | Animate state changes: circle pop, then line draw-on |
-| `cec51e0` | App icon from the Serion mark |
-| `95e5619` | Settings menu with theme colors; smaller state circle |
-| `f60b8fa` | Never count Serion's own window as app time |
-| `2c4b697` | Launch intro, magnetic drag, start at login |
-| `44ceb36` | App icon: white mark on a blue circle |
-| `1105a91` | Dashboard, per-app history, timers, alerts, light/dark mode |
-| `cf44017` | Breaks, settings in the dashboard, edge magnet, notch size, battery quit |
-| `efc3378` | Offered breaks, screen-scan counting rules, recording privacy |
-| `c8ed9d0` | Encrypted data, movable data folder, export and import |
-| `8e6520d` | PROJECT.md handoff, plus agent instructions to keep it current |
-| `a245c3a` | Release 1.0.0: installer config |
-| `d592bc7` | Fix installed-app issues: dashboard CSS, centered panels |
-| `ce0acac` | Run a single instance: second launch opens the dashboard |
-| `218fdc7` | Keep the pill window one size; panels change only its click region |
-| `25526bf` | Cursor-based click-through; stop the state icon's 1px jump |
-| `2f95149` | Notification chimes and a countdown hourglass |
-| `3845bb0` | Expand and settings buttons placed by free screen space |
-| `ac19e07` | Buttons and panel on opposite sides of the pill |
-| `54904de` | Release 1.1.0: user-facing README, MIT license |
+| `95d1cbe` | Project setup: Tauri v2 + React + TS scaffold and window probe |
+| `d4d4372` | Tracker core and pill UI |
+| `b023a05` | Smaller pill, Google Sans, idle and hold icons |
+| `43d6ab6` | Show an eye icon while counting |
+| `0e13a41` | Animate state changes: circle pop, then line draw-on |
+| `b5fd8ab` | App icon from the Serion mark |
+| `e17bf17` | Settings menu with theme colors; smaller state circle |
+| `b0af82a` | Never count Serion's own window as app time |
+| `3365c7a` | Launch intro, magnetic drag, start at login |
+| `7f5409a` | App icon: white mark on a blue circle |
+| `71f4ecb` | Dashboard, per-app history, timers, alerts, light/dark mode |
+| `519d1f4` | Breaks, settings in the dashboard, edge magnet, notch size, battery quit |
+| `1742c0e` | Offered breaks, screen-scan counting rules, recording privacy |
+| `00091eb` | Encrypted data, movable data folder, export and import |
+| `85f38b5` | PROJECT.md handoff, plus agent instructions to keep it current |
+| `579e271` | Release 1.0.0: installer config |
+| `0ebae6d` | Fix installed-app issues: dashboard CSS, centered panels |
+| `ed22a97` | Run a single instance: second launch opens the dashboard |
+| `1d7ef8b` | Keep the pill window one size; panels change only its click region |
+| `7e634a5` | Cursor-based click-through; stop the state icon's 1px jump |
+| `9f67a35` | Notification chimes and a countdown hourglass |
+| `b74d4d3` | Expand and settings buttons placed by free screen space |
+| `b511ce4` | Buttons and panel on opposite sides of the pill |
+| `776ee22` | Release 1.1.0: user-facing README, MIT license |
 
-It also rebuilt the landing page to the owner's comp on 2026-11-27 (`f6518ff`
-onward) and pointed the site and the repo at the live URL (`7288efa`). Those
+It also rebuilt the landing page to the owner's comp on 2026-11-27 (`5bf5a7a`
+onward) and pointed the site and the repo at the live URL (`54fd1dc`). Those
 commits carry no trailer.
 
 ### DeepSeek V4.1 Flash (OpenCode)
@@ -53,11 +52,11 @@ Google Stitch prompt pack, and built the first landing site. No trailer.
 
 | Commit | What it did |
 |---|---|
-| `c2d018b` | Pill display modes (Hidden / Icon / Full) and a tray icon |
-| `a7628be` | Keep startup alive without a tray, and one pill height in CSS |
-| `32bee3b` | Fix the Breaks row clipping at the dashboard's minimum width (1.2.1) |
-| `f646283` | Seed the repo's About, changelog, badges and Dependabot |
-| `2c3044f` | Landing site: one page, real screenshots, scroll-driven display modes |
+| `d5ccdcb` | Pill display modes (Hidden / Icon / Full) and a tray icon |
+| `38019fc` | Keep startup alive without a tray, and one pill height in CSS |
+| `5ff2261` | Fix the Breaks row clipping at the dashboard's minimum width (1.2.1) |
+| `ab3317e` | Seed the repo's About, changelog, badges and Dependabot |
+| `0b1ece8` | Landing site: one page, real screenshots, scroll-driven display modes |
 
 ### Also run on the landing page (OpenCode, 2026-11-27)
 
@@ -89,9 +88,9 @@ did leave a record:
   name DeepSeek V4.1 Flash and the five models above. DeepSeek's commits were
   matched by the `git commit` calls in those sessions and their times.
 
-Only Claude appears in GitHub's Contributors sidebar, because only its trailer
-email belongs to a GitHub account. The others have no such account, so this
-file is where they are credited.
+Claude was the only model in GitHub's Contributors sidebar, because only its
+trailer email belongs to a GitHub account. Those trailers were removed from the
+history on 2026-11-30, so this file is where every model is credited.
 
 ## Tools and dependencies
 
